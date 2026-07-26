@@ -41,13 +41,13 @@ Address-book-Management-System-using-C/
 Compile:
 
 ```bash
-gcc *.c -o addressbook
+gcc *.c
 ```
 
 Run:
 
 ```bash
-./addressbook
+./out
 ```
 
 On Windows:
